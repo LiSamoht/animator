@@ -6,3 +6,4 @@ build/*
 !build/dev/
 build/dev/*
 !build/dev/javascript/
+build/dev/javascript/lustre/priv
