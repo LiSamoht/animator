@@ -1,2 +1,2 @@
-import { main } from "./scratch.mjs";
+import { main } from "./animator_test.mjs";
 main();
